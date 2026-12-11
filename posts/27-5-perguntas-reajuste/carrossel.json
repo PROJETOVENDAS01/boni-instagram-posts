@@ -1,0 +1,29 @@
+{
+ "capa": {
+  "destaque": "5 PERGUNTAS",
+  "sub": "para fazer antes do reajuste do plano de saúde da sua empresa",
+  "fundo": {"arquivo": "agenda-data-circulada", "x": 0.5, "modo": "topo"}
+ },
+ "lamina": [
+  {"rotulo": "PERGUNTA 01", "icone": "lupa", "titulo": "Qual é o percentual?",
+   "texto": "Peça o índice do reajuste e o mês em que ele passa a valer. Quem avisa é a operadora, por escrito.",
+   "fundo": {"arquivo": "agenda-data-circulada", "x": 0.5}},
+  {"rotulo": "PERGUNTA 02", "icone": "documento", "titulo": "Como foi calculado?",
+   "texto": "Peça a explicação do cálculo. Ela mostra o que pesou no número: uso do grupo, custos e faixa etária.",
+   "fundo": {"arquivo": "contrato-lupa", "x": 0.5}},
+  {"rotulo": "PERGUNTA 03", "icone": "grupo", "titulo": "Quantas vidas tem?",
+   "texto": "Abaixo de 30 vidas, o percentual costuma ser o mesmo para os contratos do grupo. Com 30 ou mais, é negociado.",
+   "fundo": {"arquivo": "ep4-grupo", "x": 0.5}},
+  {"rotulo": "PERGUNTA 04", "icone": "check", "titulo": "O que mais muda?",
+   "texto": "Confira se mudou faixa etária, coparticipação ou rede. O reajuste não é só o percentual.",
+   "fundo": {"arquivo": "dinheiro-calculadora-moedas", "x": 0.5}},
+  {"rotulo": "PERGUNTA 05", "icone": "balao", "titulo": "Posso pedir ajuda?",
+   "texto": "Pode. Eu leio o aviso com você, explico em linguagem simples e mostro o que dá para fazer.",
+   "fundo": {"arquivo": "celular-aceso", "x": 0.5}}
+ ],
+ "final": {
+  "pergunta": "Chegou o aviso de reajuste?",
+  "texto_html": "Comenta <em>REAJUSTE</em> que eu te chamo no WhatsApp.",
+  "aviso": "Carências, rede e valores variam por operadora e produto."
+ }
+}
