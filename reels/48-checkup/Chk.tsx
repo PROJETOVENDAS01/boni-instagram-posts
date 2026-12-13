@@ -6,7 +6,7 @@ const GOLD = '#F5B800';
 const GOLD2 = '#FFE08A';
 const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const fr = (s: number) => Math.round(s * FPS);
-const AV_END = 24.77;
+const AV_END = 24.49;
 export const DUR_CHK = fr(AV_END + 1.3);
 const ORANGE = '#FF8A1F';
 
@@ -19,7 +19,7 @@ const SEG: [string, number, number][] = [
   ['E isso,', 12.04, 12.41], ['contando por baixo.', 12.64, 13.44],
   ['Em lugar mais caro,', 13.87, 14.72], ['passa de mil reais.', 14.97, 15.87],
   ['Com plano,', 16.41, 16.92], ['consulta e exames', 17.09, 17.66], ['pedidos pelo médico podem ter cobertura,', 17.91, 20.31], ['conforme o produto.', 20.48, 21.28],
-  ['Comenta CHECKUP', 21.86, 23.0], ['que eu te mostro a conta com plano.', 23.2, 24.57],
+  ['Comenta CHECKUP que eu te mostro a conta com plano.', 21.88, 24.29],
 ];
 const W: [string, number, number][] = SEG.flatMap(([txt, a, b]) => {
   const ws = txt.split(' ');
